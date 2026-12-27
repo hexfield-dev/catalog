@@ -1,0 +1,3 @@
+(package "https://github.com/hexfield-dev/battle-1"
+  :texts ((en "Minimal battle" "A minimal battle on a small field, the reference of the engine.")
+          (ru "Минимальный бой" "Минимальный бой на маленьком поле — эталон движка.")))
