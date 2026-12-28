@@ -1,3 +1,5 @@
 (package "https://github.com/hexfield-dev/swarm"
-  :texts ((en "Swarm" "A game with no board: the creatures make the field.")
-          (ru "Рой" "Игра без доски: поле складывают сами существа.")))
+  :players (2)
+  :has (network computer tutorials)
+  :texts ((ru "Рой" "Игра без доски: поле складывают сами существа.")
+          (en "Swarm" "A game with no board: the creatures make the field.")))
